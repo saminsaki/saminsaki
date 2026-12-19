@@ -1,83 +1,25 @@
-# 👋 Hi, I'm Samin Saki
+# Hi, I'm Samin Saki — Founder of Senvo Lab
 
-**AI & Automation Engineer | Python Developer | Data-Driven Systems Builder**
+**Robotics & Machine Learning Engineer** building **Senvo Lab**: local-first **Physical AI**, real-time **Computer Vision / biomechanical tracking**, and **privacy-aware smart spaces** running on consumer hardware.
 
-I design and build intelligent systems that combine **AI**, **workflow automation**, and **data infrastructure** to solve real operational problems.  
-My background in **Robotics Engineering**, **industrial data analysis**, and **software-driven automation** helps me approach systems with both engineering precision and product thinking.
+### Featured Builds
+- **[Senvo Lab (YouTube)](https://youtube.com/@SenvoLab)** — Building Physical AI & biomechanical computer vision prototypes in public.
+- **[`senvo-biomechanical-mirror`](https://github.com/saminsaki/senvo-biomechanical-mirror)** *(Launching)* — Local-first, privacy-aware real-time pose tracking & bilingual voice coaching (Python, OpenCV, MediaPipe).
+- **[`drilling-data-ml-pipeline`](https://github.com/saminsaki/drilling-data-ml-pipeline)** — Machine Learning & Deep Learning pipeline for industrial drilling data prediction.
 
----
+### Core Technical Stack
+- **Physical AI & Computer Vision:** Python, OpenCV, MediaPipe, Biomechanical Kinematics, Edge/Local Inference
+- **Machine Learning & Data:** PyTorch, Scikit-learn, Time-Series Modeling, SQL / PostgreSQL
+- **AI Systems & Automation:** AI Agents, RAG Pipelines, Workflow Automation (n8n)
 
-## 🚀 About Me
-
-- Building **AI-powered automation systems** for CRM, lead management, and operational workflows
-- Designing **RAG pipelines** and **AI agents** for knowledge retrieval and process support
-- Working with **Python**, **n8n**, and **PostgreSQL** to create scalable backend automation
-- Applying **machine learning and deep learning** to industrial and real-world datasets
-- Combining an **engineering mindset** with practical AI implementation for production use cases
-
----
-
-## 🧰 Tech Stack
-
-**Automation & AI**  
-`n8n` `RAG` `AI Agents` `Workflow Automation` `Prompt Engineering`
-
-**Programming & Data**  
-`Python` `SQL` `PostgreSQL` `Pandas` `NumPy` `ETL`
-
-**Machine Learning**  
-`Scikit-learn` `XGBoost` `TensorFlow` `Keras` `CNN` `LSTM` `GRU`
-
-**Deployment & Tools**  
-`FastAPI` `Docker` `Git` `Jupyter` `VS Code`
-
-**Engineering Background**  
-`Robotics` `Mechatronics` `CATIA` `PLC` `CNC` `Industrial Systems`
-
----
-
-## 📌 What I Work On
-
-- **AI Automation Systems**  
-  Building workflow-based systems that connect forms, CRMs, messaging channels, databases, and AI services into one operational pipeline.
-
-- **RAG & Knowledge Workflows**  
-  Creating AI assistants that retrieve the right information from structured and unstructured sources to support users, teams, and internal processes.
-
-- **Data Pipelines & Analytics**  
-  Preparing, cleaning, transforming, and analyzing large datasets for machine learning, reporting, and decision support.
-
-- **Industrial AI Applications**  
-  Applying predictive models and deep learning methods to complex technical datasets, especially in engineering and drilling-related domains.
-
----
-
-## 🎓 Education & Certifications
-
-- **Artificial Intelligence Engineering** — Filoger Comprehensive School of AI Engineering
-- **Scientific Computing with Python** — freeCodeCamp
-- **Python Comprehensive Artificial Intelligence Course** — Filoger
+### Background & Research
 - **B.Sc. in Robotics Engineering** — Hamedan University of Technology
-- **Mechatronics** — Iran Technical & Vocational Training
+- **AI Engineering (Top Student)** — Filoger AI School | **Scientific Computing with Python** — freeCodeCamp
+- **Selected Publications:**
+  - *Optimum Determination of Motor Mount Locations for a Cable-driven Rehabilitation Robot*
+  - *Simulation of Gait Rehabilitation on Treadmill Based on Cable Robots*
 
----
-
-## 📚 Publications
-
-- *Optimum Determination of Motor Mount Locations for a Cable-driven Rehabilitation Robot*
-- *Simulation of Gait Rehabilitation on Treadmill Based on Cable Robots*
-
----
-
-## 🌍 Connect with Me
-
-- **GitHub:** [github.com/saminsaki](https://github.com/saminsaki)
-- **Blog:** [rgohut.blogfa.com](http://rgohut.blogfa.com)
-
----
-
-## 📈 GitHub Stats
-
-![Samin's GitHub stats](https://github-readme-stats.vercel.app/api?username=saminsaki&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=saminsaki&layout=compact&theme=tokyonight)
+### Connect
+- **YouTube:** [youtube.com/@SenvoLab](https://youtube.com/@SenvoLab)
+- **LinkedIn:** [linkedin.com/in/samin-saki-696b1670](https://www.linkedin.com/in/samin-saki-696b1670/)
+- **ORCID:** [0009-0005-3918-4577](https://orcid.org/0009-0005-3918-4577)
