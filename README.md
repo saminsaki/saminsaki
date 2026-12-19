@@ -21,5 +21,6 @@
 
 ### Connect
 - **YouTube:** [youtube.com/@SenvoLab](https://youtube.com/@SenvoLab)
+- **Instagram:** [instagram.com/senvo.ir](https://instagram.com/senvo.ir)
 - **LinkedIn:** [linkedin.com/in/samin-saki-696b1670](https://www.linkedin.com/in/samin-saki-696b1670/)
 - **ORCID:** [0009-0005-3918-4577](https://orcid.org/0009-0005-3918-4577)
