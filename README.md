@@ -4,7 +4,7 @@
 
 ### Featured Builds
 - **[Senvo Lab (YouTube)](https://youtube.com/@SenvoLab)** — Building Physical AI & biomechanical computer vision prototypes in public.
-- **[`senvo-biomechanical-mirror`](https://github.com/saminsaki/senvo-biomechanical-mirror)** *(Launching)* — Local-first, privacy-aware real-time pose tracking & bilingual voice coaching (Python, OpenCV, MediaPipe).
+- **[`senvo-biomechanical-mirror`](https://github.com/saminsaki/senvo-biomechanical-mirror)** — Local-first, privacy-aware real-time pose tracking & bilingual voice coaching (Python, OpenCV, MediaPipe).
 - **[`drilling-data-ml-pipeline`](https://github.com/saminsaki/drilling-data-ml-pipeline)** — Machine Learning & Deep Learning pipeline for industrial drilling data prediction.
 
 ### Core Technical Stack
