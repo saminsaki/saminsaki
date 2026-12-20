@@ -1,26 +1,36 @@
 # Hi, I'm Samin Saki — Founder of Senvo Lab
 
-**Robotics & Machine Learning Engineer** building **Senvo Lab**: local-first **Physical AI**, real-time **Computer Vision / biomechanical tracking**, and **privacy-aware smart spaces** running on consumer hardware.
+**Robotics & AI Systems Engineer** building **Senvo Lab (AI Space Studio)**: local-first **Physical AI** and privacy-aware **smart commercial spaces** that turn off-the-shelf hardware into intelligent environments.
 
-### Featured Builds
-- **[Senvo Lab (YouTube)](https://youtube.com/@SenvoLab)** — Building Physical AI & biomechanical computer vision prototypes in public.
-- **[`senvo-biomechanical-mirror`](https://github.com/saminsaki/senvo-biomechanical-mirror)** — Local-first, privacy-aware real-time pose tracking & bilingual voice coaching (Python, OpenCV, MediaPipe).
-- **[`drilling-data-ml-pipeline`](https://github.com/saminsaki/drilling-data-ml-pipeline)** — Machine Learning & Deep Learning pipeline for industrial drilling data prediction.
+My core engineering formula combines three modular layers:
+* **Eyes (Local Computer Vision):** Privacy-first edge perception with Python, OpenCV, MediaPipe & YOLO (raw video frames stay in local RAM).
+* **Brain (Voice & LLM Intelligence):** Interactive touchless voice agents, RAG knowledge bases, and offline fallback modes.
+* **Hands (Operational Automation):** Real-time booking, CRM sync, and manager reporting via **n8n**, FastAPI, and PostgreSQL.
 
-### Core Technical Stack
-- **Physical AI & Computer Vision:** Python, OpenCV, MediaPipe, Biomechanical Kinematics, Edge/Local Inference
-- **Machine Learning & Data:** PyTorch, Scikit-learn, Time-Series Modeling, SQL / PostgreSQL
-- **AI Systems & Automation:** AI Agents, RAG Pipelines, Workflow Automation (n8n)
+## Smart-Space Prototypes & Verticals
+* **Touchless Spatial AI Receptionists** — Vision-triggered voice assistants for clinics and offices *(Next Build)*.
+* **Live Interactive Retail Shelves & Smart Displays** — Real-time product pickup detection and instant guidance.
+* **Operations Audit & Manager Assistants** — Turning existing CCTV into automated daily analytics.
+* **Biomechanical AI Mirrors** — Privacy-aware posture & movement coaching for gyms and physiotherapy.
 
-### Background & Research
-- **B.Sc. in Robotics Engineering** — Hamedan University of Technology
-- **AI Engineering (Top Student)** — Filoger AI School | **Scientific Computing with Python** — freeCodeCamp
-- **Selected Publications:**
-  - *Optimum Determination of Motor Mount Locations for a Cable-driven Rehabilitation Robot*
-  - *Simulation of Gait Rehabilitation on Treadmill Based on Cable Robots*
+## Featured Open-Source Builds
+* **Senvo Lab (YouTube):** `youtube.com/@SenvoLab` — Building Physical AI & Smart Space prototypes in public.
+* **`senvo-biomechanical-mirror`** — Prototype #01: Local-first biomechanical pose tracking, posture alerts, skeleton-only Privacy Mode & bilingual voice cues.
+* **`drilling-data-ml-pipeline`** — End-to-end Machine Learning & Deep Learning pipeline (XGBoost, CNN-LSTM, Transformer, DeepAR, TFT) for industrial time-series data.
 
-### Connect
-- **YouTube:** [youtube.com/@SenvoLab](https://youtube.com/@SenvoLab)
-- **Instagram:** [instagram.com/senvo.ir](https://instagram.com/senvo.ir)
-- **LinkedIn:** [linkedin.com/in/samin-saki-696b1670](https://www.linkedin.com/in/samin-saki-696b1670/)
-- **ORCID:** [0009-0005-3918-4577](https://orcid.org/0009-0005-3918-4577)
+## Core Technical Stack
+* **Physical AI & Vision:** Python, OpenCV, MediaPipe, YOLOv8, Edge/Local Inference, Biomechanical Kinematics
+* **AI Agents & Automation:** Voice AI, LLM/RAG Pipelines, n8n Workflow Automation, FastAPI, Docker
+* **Machine Learning & Data:** PyTorch, TensorFlow, Scikit-learn, XGBoost, Time-Series Modeling, PostgreSQL
+
+## Background & Research
+* **B.Sc. in Robotics Engineering** — Hamedan University of Technology (Thesis: *Cable-Driven Gait Rehabilitation Robotics*, 20/20)
+* **AI Engineering (Top Student)** — Filoger AI School | **Scientific Computing with Python** — freeCodeCamp
+* **Selected Publications:**
+  * *Optimum Determination of Motor Mount Locations for a Cable-driven Rehabilitation Robot* (IEEE ICRoM 2014)
+  * *Simulation of Gait Rehabilitation on Treadmill Based on Cable Robots* (ISMESTU 2014)
+
+## Connect
+* **YouTube:** https://youtube.com/@SenvoLab
+* **Instagram:** https://instagram.com/senvo.ir
+* **LinkedIn:** https://linkedin.com/in/samin-saki-696b1670
